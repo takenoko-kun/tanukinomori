@@ -1,0 +1,21 @@
+{
+  "name": "nekosuke-forest",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node offline-test.mjs && node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@dgreenheck/ez-tree": "^1.1.0",
+    "@napi-rs/canvas": "^1.2.1",
+    "esbuild": "^0.28.2",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "three": "^0.179.1",
+    "three-mesh-bvh": "^0.10.1"
+  },
+  "private": true
+}
