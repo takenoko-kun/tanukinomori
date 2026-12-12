@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+game/rt.mjs
+game/start.png
+game/night.png
+game/village.png
+Forest-Day*.json
